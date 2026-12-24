@@ -17,10 +17,10 @@ const ESTUDIO = {
   paginaDesarrollador: "",
   correo: "hello@semperanimostudios.com",
   redes: [
-    // { nombre: "TikTok",    url: "https://www.tiktok.com/@TU_USUARIO" },
-    // { nombre: "Instagram", url: "https://www.instagram.com/TU_USUARIO" },
-    // { nombre: "X",         url: "https://x.com/TU_USUARIO" },
-    // { nombre: "Facebook",  url: "https://www.facebook.com/TU_PAGINA" },
+     { nombre: "TikTok",    url: "https://www.tiktok.com/@rsk8sp" },
+     { nombre: "Instagram", url: "https://www.instagram.com/semperanimostudios" },
+     { nombre: "X",         url: "https://x.com/SemperAnimo" },
+     { nombre: "Facebook",  url: "https://www.facebook.com/SemperAnimoStudios" },
   ],
 };
 
