@@ -91,8 +91,8 @@
   </footer>
 </main>
 
-<script src="apps.js"></script>
 <script>
+function pintar() {
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
   function inicial(a) { return esc((a.nombre.replace(/[^\p{L}\p{N}]/gu, "")[0] || "?").toUpperCase()); }
@@ -144,6 +144,12 @@
   if (ESTUDIO.correo)
     document.getElementById("contacto").innerHTML = `<a href="mailto:${esc(ESTUDIO.correo)}">${esc(ESTUDIO.correo)}</a>`;
   document.getElementById("anio").textContent = new Date().getFullYear();
+}
+  // Carga apps.js sin caché, para que los cambios se vean al momento.
+  const sc = document.createElement("script");
+  sc.src = "apps.js?t=" + Date.now();
+  sc.onload = pintar;
+  document.body.appendChild(sc);
 </script>
 </body>
 </html>
