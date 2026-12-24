@@ -98,11 +98,11 @@ const APPS = [
     tipo: "app",
     descripcion: "¡De regreso y renovada! Calcula la propina y divide la cuenta entre amigos: partes iguales o cada quien lo suyo.",
     descripcionEn: "Split the bill with friends.",
-    precio: "",
+    precio: "Gratis · compras en la app",
     icono: "iconos/propinas.png",
     color: "#3B4FD8",
     nueva: true,
     estado: "disponible",
-    appStore: "https://apps.apple.com/app/id548966271",
+    appStore: "https://apps.apple.com/mx/app/mi-calculadora-de-propinas/id548966271",
   },
 ];
