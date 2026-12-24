@@ -34,7 +34,7 @@ const APPS = [
     icono: "iconos/quetienes.png",
     color: "#D7263D",
     estado: "disponible",
-    appStore: "https://apps.apple.com/app/id1320714948",
+    //appStore: "https://apps.apple.com/app/id1320714948",
     sitio: "https://semperanimo.github.io/QueTienes/",
     nueva: true,
   },
